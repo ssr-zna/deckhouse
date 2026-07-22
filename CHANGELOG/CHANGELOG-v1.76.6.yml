@@ -1,0 +1,21 @@
+cloud-provider-vsphere:
+  fixes:
+    - summary: >-
+        fix missing default StorageClass annotation when a DatastoreCluster entry sorts before all Datastore
+        entries
+      pull_request: https://github.com/deckhouse/deckhouse/pull/21457
+deckhouse:
+  fixes:
+    - summary: atomically install modules and re-download incomplete versions
+      pull_request: https://github.com/deckhouse/deckhouse/pull/21466
+deckhouse-controller:
+  fixes:
+    - summary: >-
+        Fix maintenance state tracking — module no longer gets stuck in Unmanaged after removing maintenance.
+      pull_request: https://github.com/deckhouse/deckhouse/pull/21428
+docs:
+  fixes:
+    - summary: >-
+        Added a note about the termination of support for Ubuntu 20.04 and replace the link to the Docker
+        container registry.
+      pull_request: https://github.com/deckhouse/deckhouse/pull/21472
